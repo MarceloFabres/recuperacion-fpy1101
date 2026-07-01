@@ -52,7 +52,7 @@ while continuar== "s":
                 print("La cantidad ingresada debe ser mayor a 0")
             
         except ValueError:
-            print("Error: El numero ingresado debe ser entero")
+            print("Error: El precio debe ser un numero")
         
     
     #PROCESO descuentos y valores finales
